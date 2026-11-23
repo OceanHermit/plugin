@@ -1,0 +1,9 @@
+# 使っている部品に更新が出たら、更新のプルリクエストを出してもらう（新しい版は 7 日待つ）
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 7

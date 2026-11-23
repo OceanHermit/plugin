@@ -1,0 +1,7 @@
+{
+  "name": "secure-dev",
+  "version": "0.1.0",
+  "description": "AI で自作アプリを作る人のための、作るとき・公開するときのセキュリティの決まりと自動チェック。秘密の鍵・全開放のデータベースルール・XSS・怪しいパッケージから守る。",
+  "author": { "name": "OceanHermit" },
+  "keywords": ["security", "firebase", "github-pages", "secrets"]
+}

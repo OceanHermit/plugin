@@ -1,0 +1,15 @@
+{
+  "name": "oceanhermit",
+  "owner": { "name": "OceanHermit" },
+  "metadata": {
+    "description": "OceanHermit の自分用 Claude Code プラグイン"
+  },
+  "plugins": [
+    {
+      "name": "secure-dev",
+      "source": "./plugins/secure-dev",
+      "description": "作るとき・公開するときのセキュリティの決まりと、コミット前の自動チェック",
+      "version": "0.1.0"
+    }
+  ]
+}
